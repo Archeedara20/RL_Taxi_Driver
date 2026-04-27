@@ -1,0 +1,21 @@
+{
+  "num_episodes": 500,
+  "q_learning": {
+    "mean_reward": -478.276,
+    "std_reward": 169.8080705502539,
+    "max_reward": 38.0,
+    "min_reward": -680.0,
+    "success_count": 273,
+    "success_rate": 0.546,
+    "mean_episode_length": 110.108
+  },
+  "sarsa": {
+    "mean_reward": -481.453,
+    "std_reward": 171.33259552986408,
+    "max_reward": -3.5,
+    "min_reward": -680.0,
+    "success_count": 287,
+    "success_rate": 0.574,
+    "mean_episode_length": 109.142
+  }
+}
